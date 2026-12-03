@@ -13,6 +13,8 @@ OSINT browser extensions, with store links and reviews - [osinttools.io/tools/br
 
 Free OSINT eBook's and Guides - [osintambition.org](https://osintambition.org)
 
+Open-source OSINT and attack-surface scanner - [spiderfootplus.com](https://spiderfootplus.com)
+
 ## Authors
 
 - [@osintambition](https://twitter.com/osintambition)
