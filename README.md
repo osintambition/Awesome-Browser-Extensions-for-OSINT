@@ -118,6 +118,9 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[User-Agent Switcher and Manager](https://chrome.google.com/webstore/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg)|| Extension replaces the User-Agent on websites, which allows you to fake the digital fingerprint of the researcher’s device, pretending to be a smartphone or iPad.| 
 |[ClearURLs](https://chrome.google.com/webstore/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk?hl=en)|| Application for stripping tracking tags from URLs.| 
 |[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)|| Best app for blocking ads and trackers on the internet today.|
+|[Downscript](https://panaweb.top/downscript/)|| Extracts YouTube transcripts/subtitles (TXT, SRT, VTT, Markdown) and searches/exports YouTube comments & replies (TXT, MD, CSV, JSON) locally in the browser with no API key.|
+|[Screenshot a Tab](https://panaweb.top/screenshot-a-tab/)|| Captures full-page screenshots of nested scrolling panels (Slack, Gmail, Notion, ChatGPT) as PNG, JPG, or linked PDFs with local auto-blur for redaction.|
+|[Posthaul](https://panaweb.top/posthaul/)|| Exports X (Twitter) posts, replies, bookmarks, and media locally to CSV, JSON, or Markdown without paying for the X API.|
 |[AdNauseam](https://adnauseam.io/)|| An ad blocker.| 
 |[Extensity](https://chrome.google.com/webstore/detail/extensity/jjmflmamggggndanpgfnpelongoepncg)|| Quickly enable/disable Google Chrome extensions.| 
 |[Extension Manager](https://chrome.google.com/webstore/detail/extension-manager/gjldcdngmdknpinoemndlidpcabkggco)|| Google Chrome extensions manager.| 
